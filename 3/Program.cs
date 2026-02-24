@@ -1,5 +1,6 @@
 ﻿// Ejercicios con for
 
+
 Console.WriteLine("ingrese el numero de ejercicio (1-25)");
 int ejercicio = int.Parse(Console.ReadLine());
 
